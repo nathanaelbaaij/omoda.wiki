@@ -13,4 +13,3 @@ Database: In de database zijn de productgegevens en 3D-modellen opgeslagen. Als 
 
 ### Indirect
 Een mogelijke externe entiteit is de Autoriteit Persoonsgegevens welke bepaalde regels heeft opgesteld. De regelgeving, zoals de AVG, bepaald welke gegevens opgeslagen mogen worden. Als ontwikkelaar kunnen wij rekening houden met deze regels zodat onze toevoeging aan de Omoda applicatie voldoet aan de gestelde regelgeving.
-
