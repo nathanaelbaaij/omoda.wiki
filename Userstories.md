@@ -98,3 +98,28 @@
 3A. De connectie met de database faalt.
 - De app faalt om informatie op te halen uit de database.
 - Er komt een error message in beeld die verklaart wat er is gebeurd.
+
+## Als gebruiker wil ik verschillende 3D schoenen kunnen selecteren
+### Main
+1. Gebruiker opent de app van “proof of concept”.
+2. Gebruiker kiest een van de 3d schoen modellen.
+3. Desbetreffende schoen model wordt virtueel geprojecteerd op het scherm van het mobiele apparaat.
+
+### Extensions
+1. De telefoon moet AR-functionaliteit ondersteunen, zo niet krijgt de gebruiker bij het opstarten van de app een melding dat zijn of haar apparaat niet ondersteund wordt en wellicht een lijst met apparaten die wel ondersteund worden.
+2. Als een 3D model niet beschikbaar is krijgt de gebruiker een foutmelding dat het 3D model niet beschikbaar is en het later nog eens moet proberen en anders een ander 3D model moet selecteren.
+3. Als de telefoon geen vlakte kan herkennen is het niet mogelijk om 3D modellen te plaatsen. De gebruiker kan een melding krijgen om de vlakte opnieuw te scannen en het daarna opnieuw proberen.
+
+## Als gebruiker wil ik 3D schoenen virtueel projecteren op mijn eigen voeten.
+### Main
+1. De gebruiker opent de app.
+2. Gebruiker kiest de gewenste 3d model schoenen uit.
+3. Telefoon scant de grond en plaatst de schoenen op de grond.
+4. De 3d model schoenen komen over je eigen voeten te staan.
+5. Gebruiker kan met zijn of haar camera rond de schoenen ‘zweven’ om de schoenen beter te bekijken.
+
+### Extensions
+1. Telefoon ondersteunt geen AR-functionaliteit en zal een melding krijgen wat de reden is en een lijst met welke telefoons wel de AR-functionaliteit ondersteunen.
+2. Als een 3D model niet beschikbaar is krijgt de gebruiker hierover een melding. De gebruiker kan een ander model proberen.
+3. Als de telefoon niet goed een vlakte heeft gescand krijgt de gebruiker een melding om de vloer opnieuw te scannen.
+4. Als de gebruiker in een te donkere ruimte staat kan de camera de vlakte niet goed herkennen. De gebruiker kan informatie krijgen hoe je de beste AR omgeving kan opzetten zoals genoeg licht en duidelijke vlaktes.
