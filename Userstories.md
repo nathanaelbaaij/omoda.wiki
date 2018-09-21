@@ -37,3 +37,18 @@
 - De user klikt op de ander mode
 - De user krijgt een bericht waarin staat dat deze mode niet word ondersteund
 
+## Als gebruiker wil terug kunnen keren naar de reguliere Omoda applicatie.
+### main 
+1. Gebruiker wilt geen gebruik meer maken van de 3D applicatie
+2. Gebruiker drukt op de knop “sluiten”
+3. De 3D applicatie sluit af en keert terug naar de reguliere app
+	
+### Extensions 	
+1. Reguliere app is vastgelopen
+- Applicatie sluit volledig af
+- Applicatie kan opnieuw worden gestart
+2. Geen dataverbinding om app te laden
+- App geeft melding dat er geen online connectie is
+- App sluit af
+
+
