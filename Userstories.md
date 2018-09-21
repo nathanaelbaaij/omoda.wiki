@@ -69,5 +69,23 @@
 3. Gebruiker heeft geen internetconnectie
 - App geeft foutmelding “Geen dataverbinding probeer later”
 
+## Als gebruiker wil ik 3D schoenen kunnen schalen op een vlakte.
+### Main
+1. Gebruiker projecteert een 3D model op de grond.
+2. Gebruiker wil de afmeting van het 3D model veranderen.
+3. Gebruiker gebruikt twee vingers en “knijpt” om de afmeting te veranderen.
+	
+### Extensions	
+1. Gebruiker weet niet hoe een object geschaald kan worden
+- Gebruiker drukt op vraagteken[?] voor uitleg over gebruik van de app.
+- Applicatie opent scherm met uitleg over gebruik van de app.
+- Gebruiker leest en ziet uitleg over schalen van object.
+2. Gebruiker heeft object zeer groot of klein gemaakt.
+- Gebruiker kan op reset drukken om het 3D-object terug te schalen naar standaardformaat.
+3. Apparaat van gebruiker ondersteund geen multitouch.
+- Gebruiker merkt het object niet geschaald kan worden
+- Gebruiker drukt op vraagteken[?]
+- Applicatie opent scherm met uitleg over gebruik van de app.
+- Gebruiker leest dat voor bepaalde functies multitouch benodigd is.
 
 
