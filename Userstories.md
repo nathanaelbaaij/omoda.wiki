@@ -37,8 +37,8 @@
 - De user klikt op de ander mode
 - De user krijgt een bericht waarin staat dat deze mode niet word ondersteund
 
-## Als gebruiker wil terug kunnen keren naar de reguliere Omoda applicatie.
-### main 
+## Als gebruiker wil terug kunnen keren naar de reguliere Omoda applicatie
+### Main 
 1. Gebruiker wilt geen gebruik meer maken van de 3D applicatie
 2. Gebruiker drukt op de knop “sluiten”
 3. De 3D applicatie sluit af en keert terug naar de reguliere app
@@ -50,5 +50,24 @@
 2. Geen dataverbinding om app te laden
 - App geeft melding dat er geen online connectie is
 - App sluit af
+
+## Als gebruiker wil ik meteen naar de bestelpagina kunnen
+### Main
+1. Gebruiker bekijkt een product in de 3D app die ze willen bestellen
+2. Gebruiker drukt op knop “Toevoegen aan winkelwagen”
+3. Product wordt in reguliere app aan winkelwagen toegevoegd
+4. Applicatie geeft keuze [Doorgaan]  [Naar bestelpagina]
+5. Gebruiker drukt op [Naar bestelpagina]
+6. 3D applicatie sluit af en reguliere app opent met de bestelpagina
+	
+### Extensions 	
+1. Product kan niet aan winkelwagen toegevoegd worden
+- App geeft melding “Kan niet worden toegevoegd aan winkelwagen”
+2. Winkelwagen in reguliere app werkt niet
+- App geeft foutmelding voor reguliere app
+- App herstart
+3. Gebruiker heeft geen internetconnectie
+- App geeft foutmelding “Geen dataverbinding probeer later”
+
 
 
