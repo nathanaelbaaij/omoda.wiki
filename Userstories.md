@@ -123,3 +123,24 @@
 2. Als een 3D model niet beschikbaar is krijgt de gebruiker hierover een melding. De gebruiker kan een ander model proberen.
 3. Als de telefoon niet goed een vlakte heeft gescand krijgt de gebruiker een melding om de vloer opnieuw te scannen.
 4. Als de gebruiker in een te donkere ruimte staat kan de camera de vlakte niet goed herkennen. De gebruiker kan informatie krijgen hoe je de beste AR omgeving kan opzetten zoals genoeg licht en duidelijke vlaktes.
+
+## Als gebruiker wil ik 3D schoenen virtueel projecteren op een vlakte.
+### Main
+1. De gebruiker is in de AR view. (pre-situation)
+2. De gebruiker klikt op de schoen en sleept.
+3. De gebruiker laat de schoen los op een vlakke grond.
+4. De gebruiker kan nu de schoen van alle kanten bekijken. (post-situation)
+
+### Extensions
+1. Er is geen verbinding met de database
+- De gebruiker klikt op de schoen.
+- De applicatie geeft aan dat er geen verbinding beschikbaar is.
+- De applicatie geeft een optie om je verbinding te controleren.
+2. De schoen kan niet geplaatst worden.
+- De gebruiker klikt op de schoen en sleept.
+- De gebruiker laat de schoen los op een vlakte grond.
+- De schoen verdwijnt terug naar de knop.
+- Er verschijnt een bericht dat de schoen niet geplaatst kan worden.
+3. Ground-tracking word niet ondersteund op device.
+- De gebruiker klikt op de schoen.
+- De gebruiker krijgt een melding de ground-tracking niet word ondersteund.
