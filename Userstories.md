@@ -1,5 +1,3 @@
-# User Stories
-
 ## Als gebruiker wil ik de kleur van de schoen kunnen wisselen
 ### Main
 - De user klikt op het extra informatie icoontje
