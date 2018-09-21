@@ -88,4 +88,13 @@
 - Applicatie opent scherm met uitleg over gebruik van de app.
 - Gebruiker leest dat voor bepaalde functies multitouch benodigd is.
 
+## Als gebruiker wil ik meer informatie over de schoen verkrijgen zoals kleur, prijs, beschikbaarheid en maat.
+### Main
+1. De gebruiker bevindt zich in de AR module.
+2. De gebruiker drukt op een button aan de zijkant om informatie op te halen over het product.
+3. Een klein overlay scherm verschijnt waarin relevante informatie over het product in staat.
 
+### Extentions
+3. De connectie met de database faalt.
+- De app faalt om informatie op te halen uit de database.
+- Er komt een error message in beeld die verklaart wat er is gebeurd.
