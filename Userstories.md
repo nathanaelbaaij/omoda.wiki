@@ -1,1 +1,47 @@
-<user stories here>
+# User Stories
+
+## Als gebruiker wil ik de kleur van de schoen kunnen wisselen
+### Main
+-De user klikt op het extra informatie icoontje
+-De user kiest een van de kleuropties die tevoorschijn komen boven het object
+-De kleur word toegepast op het 3D object
+### Extensions
+1. Geen andere kleuren beschikbaar
+-De user klikt op het extra informatie icoontje
+-De app laat zien dat er geen andere kleurmogelijkheden zijn
+
+2.	Kan de kleuren data niet ophalen
+-De user klikt op het exra informatie icoontje
+-De app geeft aan de user aan dat er geen database connectie kan worden gemaakt
+-De app suggereert aan de user om de internet connectie van het apparaat te controleren
+
+Titel
+Als gebruiker wil ik 3D schoenen kunnen roteren op een vlakte
+Main
+-De user klikt op een vlakte om de 3D schoenen aan te maken in de augmented reality view
+-De user gebruikt het standaard rotatie gebaar voor touchscreen apparaten om het 3D object te draaien
+Extensions
+1.	De user weet niet hoe het standaard rotatie gebaar werkt
+-De user klikt op het vraagteken icoontje om een korte uitleg te krijgen over het gebruik van de app
+
+2.	Apparaat heeft geen multi-touch support
+-De user merkt dat hij het object niet kan draaien en klikt op het vraagteken icoontje
+-Op deze pagina leest hij dat het draaien alleen werkt wanneer het apparaat multi-touch support heeft
+
+
+Titel
+Als gebruiker wil ik kunnen wisselen tussen de twee modi; (1) vlakte projectie en (2) voet projectie
+Main
+-Wanneer de user op de AR module komt kan hij kiezen tussen twee modi
+-Wanneer hij een mode heeft gekozen komt hij in de AR camera view
+-Wanneer hij wil switchen naar de andere mode klikt hij op de terug knop links bovenin de applicatie
+-De user kiest de andere mode
+Extensions
+1.	De user snapt niet niet hoe hij van mode kan switchen
+-De user klikt op het vraagteken icoontje om een korte uitleg te krijgen over het gebruik van de app
+-De user weet nu hoe hij van mode kan switchen
+
+2.	De users apparaat ondersteund geen andere mode
+-De user klikt op de ander mode
+-De user krijgt een bericht waarin staat dat deze mode niet word ondersteund
+
