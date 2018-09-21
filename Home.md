@@ -1,1 +1,1 @@
-.
+## [Definition of done](https://github.com/Proliner/omoda/wiki/Definition-of-Done)
