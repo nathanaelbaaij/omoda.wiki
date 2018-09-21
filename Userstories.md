@@ -95,6 +95,6 @@
 3. Een klein overlay scherm verschijnt waarin relevante informatie over het product in staat.
 
 ### Extensions
-3. De connectie met de database faalt.
+3A. De connectie met de database faalt.
 - De app faalt om informatie op te halen uit de database.
 - Er komt een error message in beeld die verklaart wat er is gebeurd.
