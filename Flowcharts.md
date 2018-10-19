@@ -12,9 +12,10 @@
 ### Als gebruiker wil ik kunnen wisselen tussen de twee modi; (1) vlakte projectie en (2) voet projectie
 
 ### Als gebruiker wil terug kunnen keren naar de reguliere Omoda applicatie
-![Terugkeren naar Omoda app](https://i.imgur.com/YQF6kw2.png)
+![Flowchart Terugkeren naar Omoda app](https://i.imgur.com/YQF6kw2.png)
 
 ### Als gebruiker wil ik meteen naar de bestelpagina kunnen
+![Flowchart naar bestelpagina](https://i.imgur.com/85fuWZ1.png)
 
 ### Als gebruiker wil ik meer informatie over de schoen verkrijgen zoals kleur, prijs, beschikbaarheid en maat
 
