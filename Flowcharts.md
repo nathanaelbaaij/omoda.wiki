@@ -1,3 +1,6 @@
+##Introductie
+De flowcharts zijn gemaakt om de beschreven use cases schematisch te visualiseren. Hierbij is uitgegaan van het belangrijkste succes scenario.
+
 ### Als gebruiker wil ik de kleur van de schoen kunnen wisselen
 
 ### Als gebruiker wil ik 3D schoenen virtueel projecteren op een vlakte
