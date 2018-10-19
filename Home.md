@@ -4,3 +4,5 @@
 ## [User stories](https://github.com/Proliner/omoda/wiki/Userstories)
 ## [Flowcharts](https://github.com/Proliner/omoda/wiki/Flowcharts)
 ## [Wireframes & Mockups](https://github.com/Proliner/omoda/wiki/Wireframes--&--Mockups)
+## [Entiteit Relatie Diagram (ERD)](https://github.com/Proliner/omoda/wiki/Flowcharts)
+## [Data Flow Diagram (DFD)](https://github.com/Proliner/omoda/wiki/Flowcharts)
