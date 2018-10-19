@@ -1,4 +1,4 @@
-![](https://i.imgur.com/xGOpOX9.jpg)
+![](https://i.imgur.com/wi5Mid9.png)
 
 ## Entiteiten
 ### Actief
