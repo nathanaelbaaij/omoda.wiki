@@ -5,14 +5,17 @@
 ### Als gebruiker wil ik 3D schoenen kunnen roteren op een vlakte
 
 ### Als gebruiker wil ik 3D schoenen kunnen schalen op een vlakte
+![Wireframe schoenen schalen](https://i.imgur.com/OKtRkzb.png)
 
 ### Als gebruiker wil ik 3D schoenen virtueel projecteren op mijn eigen voeten
 
 ### Als gebruiker wil ik kunnen wisselen tussen de twee modi; (1) vlakte projectie en (2) voet projectie
 
 ### Als gebruiker wil terug kunnen keren naar de reguliere Omoda applicatie
+![Wireframe terugkeren naar Omoda app](https://i.imgur.com/qXkNEQn.png)
 
 ### Als gebruiker wil ik meteen naar de bestelpagina kunnen
+![Wireframe naar bestelpagina](https://i.imgur.com/FbFFEim.png)
 
 ### Als gebruiker wil ik meer informatie over de schoen verkrijgen zoals kleur, prijs, beschikbaarheid en maat
 
