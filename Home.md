@@ -1,4 +1,4 @@
-_De te ontwikkelen app is een AR (Augmented Reality) Module voor de bestaande Omoda app waarmee de klant schoenen virtueel kan projecteren met behulp van een smartphone. De gebruiker kan de schoen op deze manier virtueel bekijken en hiermee bepalen of ze de schoenen willen bestellen._
+_De te ontwikkelen app is een AR (Augmented Reality) Module voor de bestaande Omoda app waarmee de klant schoenen virtueel kan projecteren met behulp van een smartphone. De gebruiker kan de schoen op deze manier virtueel bekijken en hiermee bepalen of ze de schoenen willen bestellen. Om deze module te realiseren zal gebruik gemaakt worden van de Unity3D engine die in staat is om te werken met augmented reality._
 
 ## [Definition of done](https://github.com/Proliner/omoda/wiki/Definition-of-Done)
 ## [Git afspraken](https://github.com/Proliner/omoda/wiki/Git-afspraken)
