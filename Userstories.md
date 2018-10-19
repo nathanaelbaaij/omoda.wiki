@@ -29,9 +29,6 @@
 2. Gebruiker wil de afmeting van het 3D model veranderen.
 3. Gebruiker gebruikt twee vingers en “knijpt” om de afmeting te veranderen.
 
-### Flowchart
-![Flowchart schoenen schalen](https://i.imgur.com/Lfk5aUG.png)
-	
 ### Extensions	
 1. Gebruiker weet niet hoe een object geschaald kan worden
 - Gebruiker drukt op vraagteken[?] voor uitleg over gebruik van de app.
