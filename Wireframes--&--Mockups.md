@@ -1,6 +1,7 @@
 ### Als gebruiker wil ik de kleur van de schoen kunnen wisselen
 
 ### Als gebruiker wil ik 3D schoenen virtueel projecteren op een vlakte
+![Wireframe schoenen plaatsen op een vlakte](https://imgur.com/tvySSZS.png)
 
 ### Als gebruiker wil ik 3D schoenen kunnen roteren op een vlakte
 
@@ -8,6 +9,7 @@
 ![Wireframe schoenen schalen](https://i.imgur.com/OKtRkzb.png)
 
 ### Als gebruiker wil ik 3D schoenen virtueel projecteren op mijn eigen voeten
+![Wireframe schoenen plaatsen op voeten](https://imgur.com/jRQPIhs.png)
 
 ### Als gebruiker wil ik kunnen wisselen tussen de twee modi; (1) vlakte projectie en (2) voet projectie
 
@@ -20,3 +22,4 @@
 ### Als gebruiker wil ik meer informatie over de schoen verkrijgen zoals kleur, prijs, beschikbaarheid en maat
 
 ### Als gebruiker wil ik verschillende 3D schoenen kunnen selecteren
+![Wireframe schoenen kiezen](https://imgur.com/mTbyxmE.png)
