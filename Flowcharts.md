@@ -22,4 +22,4 @@ _De flowcharts zijn gemaakt om de beschreven use cases schematisch te visualiser
 ### Als gebruiker wil ik meer informatie over de schoen verkrijgen zoals kleur, prijs, beschikbaarheid en maat
 
 ### Als gebruiker wil ik verschillende 3D schoenen kunnen selecteren
-![Flowchart schoenen selecteren](https://imgur.com/a/4MOW8Df)
+![Flowchart schoenen selecteren](https://imgur.com/ju4YbfW)
