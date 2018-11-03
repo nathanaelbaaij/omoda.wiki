@@ -3,6 +3,7 @@ _De flowcharts zijn gemaakt om de beschreven use cases schematisch te visualiser
 ### Als gebruiker wil ik de kleur van de schoen kunnen wisselen
 
 ### Als gebruiker wil ik 3D schoenen virtueel projecteren op een vlakte
+![Flowchart schoenen projecteren op vlakte](https://imgur.com/ALUXgSj.png)
 
 ### Als gebruiker wil ik 3D schoenen kunnen roteren op een vlakte
 
