@@ -1,5 +1,5 @@
 ### Als gebruiker wil ik de kleur van de schoen kunnen wisselen
-https://imgur.com/a/t3iC7al.png
+https://imgur.com/WaJisU9.png
 
 ### Als gebruiker wil ik 3D schoenen virtueel projecteren op een vlakte
 ![Wireframe schoenen plaatsen op een vlakte](https://imgur.com/tvySSZS.png)
