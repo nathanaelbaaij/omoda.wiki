@@ -23,6 +23,7 @@
 ![Wireframe naar bestelpagina](https://i.imgur.com/FbFFEim.png)
 
 ### Als gebruiker wil ik meer informatie over de schoen verkrijgen zoals kleur, prijs, beschikbaarheid en maat
+![Wireframe opvragen productinfo](https://chito.ge/4031c0.png)
 
 ### Als gebruiker wil ik verschillende 3D schoenen kunnen selecteren
 ![Wireframe schoenen kiezen](https://imgur.com/mTbyxmE.png)
