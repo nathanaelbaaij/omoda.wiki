@@ -19,7 +19,7 @@ _De flowcharts zijn gemaakt om de beschreven use cases schematisch te visualiser
 ![Flowchart tussen mode switchen](https://i.imgur.com/GBUeE44.png)
 
 ### Als gebruiker wil terug kunnen keren naar de reguliere Omoda applicatie
-![Flowchart schoenen projecteren op voeten](https://imgur.com/DlzLxbc.png)
+![Flowchart terugkeren naar Omoda app](https://imgur.com/DlzLxbc.png)
 
 ### Als gebruiker wil ik meteen naar de bestelpagina kunnen
 ![Flowchart naar bestelpagina](https://i.imgur.com/85fuWZ1.png)
