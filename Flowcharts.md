@@ -25,6 +25,7 @@ _De flowcharts zijn gemaakt om de beschreven use cases schematisch te visualiser
 ![Flowchart naar bestelpagina](https://i.imgur.com/85fuWZ1.png)
 
 ### Als gebruiker wil ik meer informatie over de schoen verkrijgen zoals kleur, prijs, beschikbaarheid en maat
+![Flowchart productinfo opvragen](https://chito.ge/c6ed94.png)
 
 ### Als gebruiker wil ik verschillende 3D schoenen kunnen selecteren
 ![Flowchart schoenen selecteren](https://imgur.com/ju4YbfW.png)
