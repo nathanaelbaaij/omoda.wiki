@@ -10,7 +10,7 @@ Wij gebruiken de Gitflow Workflow omdat wij graag een definitieve en stabiele br
 ### Git regels 
 * `feature-<naam>` en naam verwijst naar de feature waar je aan gaat werken.
 * Als je klaar bent met je feature doe je een pull-request op de development branch.
-* Na elke sprint voegen we development samen met de master branch, mist goedkeuring van de klant.
+* Na elke sprint voegen we development samen met de master branch, mits goedkeuring van de klant.
 * Vermeld je issue id het commit bericht. https://help.github.com/articles/closing-issues-using-keywords/
 * Minimaal 2 teamleden moet een pull-request controleren. Als beide akkoord gaan kan het gemerged worden met de desbetreffende branch.
 * Los eerst je merge conflicten op voordat je een pull-request doet.
