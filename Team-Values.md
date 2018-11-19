@@ -27,7 +27,7 @@
 * Probeer (geluids) overlast voor elkaar en anderen te voorkomen
 * Een grapje moet kunnen maar weet waar de grenzen liggen
 * Geef opbouwende feedback
-* Brand elkaar niet af 🔥
+* Brand elkaar niet af
 * Wees op tijd
 
 # Moed 
