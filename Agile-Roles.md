@@ -43,6 +43,7 @@ Vaardigheden
 Verantwoordelijkheden
 * Je checkt of de kwaliteit van gerealiseerde producten voldoet aan de definition of done
 * Je geeft feedback en vraagt herziening aan van inadequaat opgeleverd werk
+* Je controleert pull requests
 
 Vaardigheden
 * Je bent goed bewust van de definition of done
