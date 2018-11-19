@@ -39,10 +39,11 @@ Vaardigheden
 * Je plant en bewaakt de tijd
 * Je herkent kansen en risico's
 
-# Nieuwe Rol!
+# Quality Control
 Verantwoordelijkheden
-* Deze rol is afgesproken door het team
-* Deze rol is nuttig en relevant voor het project
+* Je checkt of de kwaliteit van gerealiseerde producten voldoet aan de definition of done
+* Je geeft feedback en vraagt herziening aan van inadequaat opgeleverd werk
 
 Vaardigheden
-*  >///<
+* Je bent goed bewust van de definition of done
+* Je bent bewust van de inhoud van de issues
