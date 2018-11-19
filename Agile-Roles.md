@@ -38,3 +38,11 @@ Verantwoordelijkheden
 Vaardigheden
 * Je plant en bewaakt de tijd
 * Je herkent kansen en risico's
+
+# Nieuwe Rol!
+Verantwoordelijkheden
+* Deze rol is afgesproken door het team
+* Deze rol is nuttig en relevant
+
+Vaardigheden
+* >///<
