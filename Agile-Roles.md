@@ -45,4 +45,4 @@ Verantwoordelijkheden
 * Deze rol is nuttig en relevant
 
 Vaardigheden
-* >///<
+* >>///<
