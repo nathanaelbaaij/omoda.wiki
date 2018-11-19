@@ -1,1 +1,4 @@
 # Developer
+Verantwoordelijkheden
+
+Vaardigheden
