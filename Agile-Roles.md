@@ -42,7 +42,7 @@ Vaardigheden
 # Nieuwe Rol!
 Verantwoordelijkheden
 * Deze rol is afgesproken door het team
-* Deze rol is nuttig en relevant
+* Deze rol is nuttig en relevant voor het project
 
 Vaardigheden
-* >>///<
+* />///<
