@@ -3,6 +3,7 @@ _De te ontwikkelen app is een AR (Augmented Reality) Module voor de bestaande Om
 ## [Definition of done](https://github.com/Proliner/omoda/wiki/Definition-of-Done)
 ## [Git afspraken](https://github.com/Proliner/omoda/wiki/Git-afspraken)
 ## [Systeem Context](https://github.com/Proliner/omoda/wiki/Systeem-Context)
+## [Team Values](https://github.com/Proliner/omoda/wiki/Team-Values)
 ## [User stories](https://github.com/Proliner/omoda/wiki/Userstories)
 ## [Flowcharts](https://github.com/Proliner/omoda/wiki/Flowcharts)
 ## [Wireframes & Mockups](https://github.com/Proliner/omoda/wiki/Wireframes--&--Mockups)
