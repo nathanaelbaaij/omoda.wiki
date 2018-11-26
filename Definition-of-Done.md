@@ -6,6 +6,7 @@ Feature / User Story:
 * Het project is op te starten en te gebruiken zonder errors.
 * De issue is succesvol goedgekeurd dankzij verificatie bij een pull request.
 
+
 Sprint:
 * Bij elke issue is voldaan aan zijn definition of done.
 * Alle "to do's" zijn succesvol afgemaakt.
