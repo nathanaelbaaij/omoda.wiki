@@ -1,4 +1,4 @@
-#Feature / User Story:
+# Feature / User Story:
 * De issue is in zijn volledigheid uitgewerkt.
 * De issue moet voorzien zijn van een simpele, verduidelijkende titel.
 * De issue voldoet aan de verwachtingen die de titel opwekt.
@@ -6,7 +6,7 @@
 * Het project is op te starten en te gebruiken zonder errors.
 * De issue is succesvol goedgekeurd dankzij verificatie bij een pull request.
 
-#Sprint:
+# Sprint:
 * Bij elke issue is voldaan aan zijn definition of done.
 * Alle "to do's" zijn succesvol afgemaakt.
 * De product backlog is succesvol bijgewerkt.
